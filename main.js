@@ -1,4 +1,4 @@
-// Task 2: Check that the message has at least 10 characters.
+
 const contactForm = document.getElementById("contactForm");
 
 contactForm.addEventListener("submit", function(event) {

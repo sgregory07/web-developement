@@ -1,4 +1,3 @@
-
 const contactForm = document.getElementById("contactForm");
 
 contactForm.addEventListener("submit", function(event) {
@@ -7,8 +6,7 @@ contactForm.addEventListener("submit", function(event) {
     const message = document.getElementById("message").value.trim();
     const feedback = document.getElementById("formFeedback");
 
-
-// week 12 Use JavaScript to check for at least 10 characters after trimming spaces.
+    // week 12 Use JavaScript to check for at least 10 characters after trimming spaces.
     if (message.length < 10) {
         feedback.textContent = "Please enter at least 10 characters.";
     } else {

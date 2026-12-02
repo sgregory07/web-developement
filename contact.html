@@ -23,41 +23,37 @@
 
     <main>
         <h2>Contact Lucas</h2>
+
         <p>Have a question about winter adventures? Fill in the form below.</p>
 
-<!-- Week 12 makig name phone email + comments prompt -->
+        <!-- Week 12 makig name phone email + comments prompt -->
 
-
-            <form id="contactForm"></form>
+        <form id="contactForm">
             <p>
                 <label for="name">Name:</label><br>
                 <input type="text" id="name" name="name" required>
             </p>
-
             <p>
                 <label for="email">Email:</label><br>
                 <input type="email" id="email" name="email" required>
             </p>
-
             <p>
                 <label for="phone">Phone number:</label><br>
                 <input type="tel" id="phone" name="phone"
-                        pattern="[0-9]{7,15}"
-                        title="Enter 7 to 15 digits, without spaces."
-                        required>
+                       pattern="[0-9]{7,15}"
+                       title="Enter 7 to 15 digits, without spaces."
+                       required>
             </p>
-
             <p>
                 <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="5"></textarea>
+                <textarea id="message" name="message" rows="5"
+                          aria-describedby="formFeedback"
+                          required></textarea>
             </p>
-
-
             <button type="submit">Check message</button>
-<p id="formFeedback" role="status"></p>
+            <p id="formFeedback" role="status"></p>
         </form>
     </main>
-<script src="main.js"></script>
+    <script src="main.js"></script>
 </body>
-
-</html> 
+</html>

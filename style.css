@@ -135,4 +135,13 @@ footer {
     #sports > .sport-card {
         width: calc((100% - 40px) / 3);
     }
+
+
+#message {
+    width: 300px;
+    height: 150px;
+    max-width: 100%;
+    box-sizing: border-box;
+    resize: none;
+}
 }

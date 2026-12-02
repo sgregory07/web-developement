@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Lucas Snow</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Snow Trails Travel Agency</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Lucas</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Lucas</h2>
+        <p>Have a question about winter adventures? Fill in the form below.</p>
+
+<!-- Week 12 makig name phone email + comments prompt -->
+
+
+            <form id="contactForm"></form>
+            <p>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name">
+            </p>
+
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email">
+            </p>
+
+            <p>
+                <label for="phone">Phone number:</label><br>
+                <input type="tel" id="phone" name="phone"
+       pattern="[0-9]{7,15}"
+       title="Enter 7 to 15 digits, without spaces."
+       required>
+            </p>
+
+            <p>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5"></textarea>
+            </p>
+
+
+            <button type="submit">Check message</button>
+<p id="formFeedback" role="status"></p>
+        </form>
+    </main>
+<script src="main.js"></script>
+</body>
+
+</html> 
